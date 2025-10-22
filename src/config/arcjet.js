@@ -1,4 +1,4 @@
-import arcjet, { detectBot, tokenBucket, shield } from '@arcjet/node';
+import arcjet, { detectBot, shield } from '@arcjet/node';
 import { slidingWindow } from '@arcjet/node';
 
 const aj = arcjet({

@@ -95,7 +95,7 @@ export const signout = async (req, res, next) => {
   try {
     cookies.clear(res, 'token');
 
-    logger.info(`User signed out successfully`);
+    logger.info('User signed out successfully');
     return res.status(200).json({
       message: 'User signed out successfully',
     });

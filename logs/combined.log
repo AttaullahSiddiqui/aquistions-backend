@@ -50,3 +50,32 @@
 {"level":"info","message":"::1 - - [22/Oct/2025:07:15:43 +0000] \"GET /health HTTP/1.1\" 403 51 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
 {"level":"info","message":"Getting Users...","service":"aquisitions-api"}
 {"level":"info","message":"::1 - - [22/Oct/2025:07:43:15 +0000] \"GET /api/users/ HTTP/1.1\" 200 359 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:07:52:00 +0000] \"GET /api/users/2 HTTP/1.1\" 200 13 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:07:52:25 +0000] \"GET /api/users/2 HTTP/1.1\" 200 13 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 2","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:07:54:22 +0000] \"GET /api/users/2 HTTP/1.1\" 404 28 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 2","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:07:54:36 +0000] \"GET /api/users/2 HTTP/1.1\" 404 28 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 2","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:07:54:52 +0000] \"GET /api/users/2 HTTP/1.1\" 404 28 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 2","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:07:55:59 +0000] \"GET /api/users/2 HTTP/1.1\" 200 51 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 2","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:07:56:21 +0000] \"GET /api/users/2 HTTP/1.1\" 200 51 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 2","service":"aquisitions-api"}
+{"level":"error","message":"Error getting user details User not found","service":"aquisitions-api","stack":"Error: User not found\n    at getUser (file:///D:/Coding/Learning/NODE/javascript_mastery/acquisitions/src/services/users.service.js:39:22)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async fetchUser (file:///D:/Coding/Learning/NODE/javascript_mastery/acquisitions/src/controllers/users.controller.js:32:18)"}
+{"level":"error","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:07:58:17 +0000] \"GET /api/users/2 HTTP/1.1\" 500 518 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 2","service":"aquisitions-api"}
+{"level":"error","message":"Error getting user details User not found","service":"aquisitions-api","stack":"Error: User not found\n    at getUser (file:///D:/Coding/Learning/NODE/javascript_mastery/acquisitions/src/services/users.service.js:39:22)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async fetchUser (file:///D:/Coding/Learning/NODE/javascript_mastery/acquisitions/src/controllers/users.controller.js:32:18)"}
+{"level":"error","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:08:03:19 +0000] \"GET /api/users/2 HTTP/1.1\" 500 518 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 2","service":"aquisitions-api"}
+{"level":"error","message":"Error getting user details User not found","service":"aquisitions-api","stack":"Error: User not found\n    at getUser (file:///D:/Coding/Learning/NODE/javascript_mastery/acquisitions/src/services/users.service.js:39:22)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async fetchUser (file:///D:/Coding/Learning/NODE/javascript_mastery/acquisitions/src/controllers/users.controller.js:32:18)"}
+{"level":"error","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:09:52:39 +0000] \"GET /api/users/2 HTTP/1.1\" 500 518 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"Getting user with id: 3","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:09:53:02 +0000] \"GET /api/users/3 HTTP/1.1\" 200 193 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:09:59:26 +0000] \"GET /api/users/3 HTTP/1.1\" 401 72 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:09:59:41 +0000] \"GET /api/auth/sign-in HTTP/1.1\" 404 155 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
+{"level":"info","message":"::1 - - [22/Oct/2025:09:59:47 +0000] \"GET /api/users/3 HTTP/1.1\" 401 72 \"-\" \"PostmanRuntime/7.46.0\"","service":"aquisitions-api"}
